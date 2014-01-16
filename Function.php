@@ -2,12 +2,12 @@
 /**
  * @package Disable Updates Manager
  * @author Websiteguy
- * @version 2.6.0
+ * @version 2.7.0
 */
 /*
 Plugin Name: Disable Updates Manager
 Plugin URI: http://wordpress.org/plugins/stops-core-theme-and-plugin-updates/
-Version: 2.6.0
+Version: 2.7.0
 Description: Pick which type of updates you would like to disable. Just use are new settings forum.
 Author: Websiteguy
 Author URI: http://profiles.wordpress.org/kidsguide/
@@ -322,7 +322,7 @@ Foundation, Inc., 51 Franklin St, Fifth Floor, Boston, MA  02110-1301  USA
 			<h3>&nbsp;Other Settings</h3>
 		<div class="inside">
 							<label for="page_notify">
-									<input type="checkbox" <?php checked(1, (int)$this->status['page'], true); ?> value="1" id="page_notify" name="_disable_updates[page]"> <?php _e('Remove Updates Page (Under Dashboard)', 'disable-updates-manager') ?>
+									<input type="checkbox" <?php checked(1, (int)$this->status['page'], true); ?> value="1" id="page_notify" name="_disable_updates[page]"> <?php _e('Remove Updates Page <small>(Under Dashboard)</small>', 'disable-updates-manager') ?>
 							</label>
 		</div>
 		</div>

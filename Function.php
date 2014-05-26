@@ -2,19 +2,19 @@
 /**
  * @package Disable Updates Manager
  * @author Websiteguy
- * @version 4.0
+ * @version 4.0.2
 */
 /*
 Plugin Name: Disable Updates Manager
 Plugin URI: http://wordpress.org/plugins/stops-core-theme-and-plugin-updates/
-Version: 4.0
+Version: 4.0.2
 Description: Pick which type of updates you would like to disable. Just use the settings.
 Author: Websiteguy
 Author URI: http://profiles.wordpress.org/kidsguide/
 License: GPL2
 Text Domain: stops-core-theme-and-plugin-updates
 Domain Path: /lang
-Tested up to WordPress 3.9
+Tested up to WordPress 3.9.1
 */
 /*
 License:
@@ -39,7 +39,7 @@ or go to the license.txt in the trunk.
 
 // Define version.
 
-	define("DISABLEUPDATESMANAGERVERSION", "4.0");
+	define("DISABLEUPDATESMANAGERVERSION", "4.0.2");
 
     class Disable_Updates {
 	    // Set status in array

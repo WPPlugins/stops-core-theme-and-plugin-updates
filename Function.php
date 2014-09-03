@@ -3,12 +3,12 @@
  * @package Disable Updates Manager
  * @author MPS Plugins
  * @email webguywp@gmail.com
- * @version 4.2.21
+ * @version 4.2.24
  */
 /*
 Plugin Name: Disable Updates Manager
 Plugin URI: http://www.mpswp.wordpress.com
-Version: 4.2.21
+Version: 4.2.24
 Description: A configurable plugin that disables updates for you. Easy, clean and helpful.
 Author: MPS Plugins
 Author URI: http://www.mpswp.wordpress.com
@@ -38,7 +38,7 @@ Go to the license.txt in the trunk for more information.
 class Disable_Updates {
 
 	// Define version.
-	const VERSION = '4.2.21';
+	const VERSION = '4.2.24';
 
 	private static $page_hook = '';
 
@@ -62,7 +62,7 @@ class Disable_Updates {
 		// load the values recorded.
 		$this->load_disable_updates();
 	}
-	
+		
 	static function load_textdomain() {
 	
 		load_plugin_textdomain( 'disable-updates-manager', FALSE, basename( dirname( __FILE__ ) ) . '/lang' );
@@ -184,7 +184,6 @@ static function validate_settings( $value ) {
 				$links,
 				array( '<a href="http://www.wordpress.org/support/plugin/stops-core-theme-and-plugin-updates">Support</a>' ),
 				array( '<a href="http://www.wordpress.org/plugins/stops-core-theme-and-plugin-updates/faq/">FAQ</a>' ),
-				array( '<a href="https://www.youtube.com/watch?v=ppCxjREhF9g">Tutorial</a>' ),
 				array( '<a href="https://github.com/Websiteguy/disable-updates-manager">GitHub</a>' )
 			);
 		}
@@ -606,7 +605,6 @@ add_action( 'admin_init', 'c2c_no_browser_nag' );
 		return $r;
 	}
 	
-	
 	// Help Tab
 	static function help_tab() {
 		global $test_help_page;
@@ -614,8 +612,20 @@ add_action( 'admin_init', 'c2c_no_browser_nag' );
 		$screen  = get_current_screen();
 		$content1 = <<<CONTENT1
 		
+<div class="updated" id="update">
+			
+	<p>Please <a href="https://wordpress.org/support/view/plugin-reviews/stops-core-theme-and-plugin-updates?rate=5#postform">rate this plugin</a> according.</p>
+
+</div>
+<div class="error" id="error">
+			
+	<p><strong>Please Note! - </strong>If either your WordPress core, theme, or plugins get too out
+	   of date, you may run into compatibility problems. Check the capability tab in the help tab for more information.</p>
+
+</div>
+		
 <p>
-Disable Updates Manager 4.2.20 is the most innovative version yet. With the last few updates, you will notice some new key features mostly in the settings page. The settings page had a major redo with its new metaboxes to make them drag and drop with cool screen options plus in the setting, we used some Chosen integration. Included in all of that is some minor fixes to the grammar and layout. 
+Disable Updates Manager 4.2.22 is the most innovative version yet. With the last few updates, you will notice some new key features mostly in the settings page. The settings page had a major redo with its new metaboxes to make them drag and drop with cool screen options plus in the setting, we used some Chosen integration. Included in all of that is some minor fixes to the grammar and layout. 
 <br>
 <br>
 For the code, it had a fix up. The language files got compressed into on simple file plus the code is now sorted in some more folders making it easier to navigate through.
@@ -627,15 +637,30 @@ If you are having trouble with any of the new features in Disable Updates Manage
 CONTENT1;
 
 		$content2 = <<<CONTENT2
-		
+		<div class="updated" id="update">
+			
+	<p>Please <a href="https://wordpress.org/support/view/plugin-reviews/stops-core-theme-and-plugin-updates?rate=5#postform">rate this plugin</a> according.</p>
+
+</div>
+<div style="width:40%;padding:0 10pt 0 0;float:left;">
+<p>
+<iframe width="280" height="157" src="//www.youtube.com/embed/gm03k-Oxt38?rel=0" frameborder="0" allowfullscreen></iframe>
+</p>
+</div>
+<div style="width:40%;padding:0 10pt 0 0;float:right;">
 <p>
 <iframe width="280" height="157" src="//www.youtube.com/embed/9vPVis3NZHI?rel=0" frameborder="0" allowfullscreen></iframe>
 </p>
+</div>
 
 CONTENT2;
 
 		$content3 = <<<CONTENT3
-		
+		<div class="updated" id="update">
+			
+	<p>Please <a href="https://wordpress.org/support/view/plugin-reviews/stops-core-theme-and-plugin-updates?rate=5#postform">rate this plugin</a> according.</p>
+
+</div>
 <p>
     <a href="http://mpswp.wordpress.com">Our Website</a>
 	<br>
@@ -649,7 +674,11 @@ CONTENT2;
 CONTENT3;
 
 		$content4 = <<<CONTENT4
-		
+		<div class="updated" id="update">
+			
+	<p>Please <a href="https://wordpress.org/support/view/plugin-reviews/stops-core-theme-and-plugin-updates?rate=5#postform">rate this plugin</a> according.</p>
+
+</div>
 <p>
 You can use the following controls to arrange the settings to suit your workflow. 
 <br>
@@ -686,9 +715,13 @@ CONTENT4;
 CONTENT5;
 
 		$content6 = <<<CONTENT6
-		
+		<div class="updated" id="update">
+			
+	<p>Please <a href="https://wordpress.org/support/view/plugin-reviews/stops-core-theme-and-plugin-updates?rate=5#postform">rate this plugin</a> according.</p>
+
+</div>
 <p>
-Works with WordPress 3.9.2 and is tested with WordPress 4.0 (WordPress 4.0 is not released yet, but WordPress 4.0 beta has).
+Works with WordPress 3.9.2 and is tested with WordPress 4.0 beta4.
 <br>
 <br>
 This plugin is tested with popular plugins, like Jetpack, to make sure that there are no conflicts between each other.
@@ -931,7 +964,7 @@ CONTENT6;
 		}
 
 	}
-
+	
 	// Settings page (under dashboard).
 	static function display_page() {
 	?>
@@ -949,14 +982,8 @@ CONTENT6;
 		$status = get_option( '_disable_updates' );
  
 		?>
-		
+
 		<div class="dashboard-widgets-wrap">
-	
-			<div class="error" style="width: auto;">
-				<p><strong>Please Note! - </strong>If either your WordPress core, theme, or plugins get too out
-					of date, you may run into compatibility problems.</p>
-			<?php get_settings_errors()?>
-			</div>
            
 			<div id="dashboard-widgets" class="metabox-holder columns-<?php echo 1 == get_current_screen()->get_columns() ? '1' : '2'; ?>">
 
@@ -988,7 +1015,7 @@ CONTENT6;
 			</div><!-- #dashboard-widgets -->
 
 		</div><!-- .dashboard-widgets-wrap -->
-
+		
 	<?php
 	}
 }

@@ -1,6 +1,6 @@
 === Disable Updates Manager ===
 Contributors: MPS Plugins, kidsguide, shazahm1@hotmail.com, szepeviktor
-Tags: Disable All Updates, Disable Plugin Updates, Disable Theme Updates, Disable WordPress Core Updates, Disable Core Updates, Disable Updates Settings, Disable Updates, Disable All WordPress Updates, Disable All WordPress Updates Settings, Disable Updates Manager, Disable All Updates Manager, Disable Updates Manager Settings, Update Check, No Browser Nag, MPS Plugins
+Tags: Disable All Updates, Disable Plugin Updates, Disable Theme Updates, Disable WordPress Core Updates, Disable Core Updates, Disable Updates Settings, Disable Updates, Disable All WordPress Updates, Disable All WordPress Updates Settings, Disable Updates Manager, Disable All Updates Manager, Disable Updates Manager Settings, Update Check, No Browser Nag, MPS Plugins, Manager, Disable, Updates
 Requires at least: 3.0
 Tested up to: 4.0
 Stable tag: trunk
@@ -32,7 +32,9 @@ To see more features view the <a href="http://wordpress.org/plugins/stops-core-t
 
 <a href="http://www.mpswp.wordpress.com">Check our blog for beta releases, updates, and other information</a>. You can also check out our <a target="_blank" href="https://github.com/Websiteguy/disable-updates-manager">GitHub Repository</a>.
 
-= Video Tutorial =
+= Video Tutorials =
+[youtube https://www.youtube.com/watch?v=gm03k-Oxt38]
+
 [youtube https://www.youtube.com/watch?v=9vPVis3NZHI]
 
 == Frequently Asked Questions ==
@@ -74,10 +76,27 @@ Installing Disable Updates Manager.
 3.That's it. You're ready to go!
 
 == Changelog ==
+= 4.2.24 =
+* New Video Promo!
+* Tested with WordPress 4.0 beta4.
+* Made help tab rate notice display on all tabs.
+* Rearranged the tutorials. 
+
+= 4.2.23* =
+* Fixed debug error
+
+= 4.2.22* =
+* Fixed debug to make true.
+* Moved settings notice into help tab.
+* Added extra content to notice in settings.
+* Added new notice in help tab.
+* Added new tags to readme.txt.
+
 = 4.2.21 =
 * Added capability section to help tab.
+* Added and removed a few minor things.
 
-= 4.2.20 =
+= 4.2.20* =
 * Removed double style.css (removed the one that was not in assets).
 * Changed License.txt.
 * Added new contributor to help tab.

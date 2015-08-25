@@ -5,9 +5,9 @@ msgid ""
 msgstr ""
 "Project-Id-Version: Easy Updates Manager v1.0.0\n"
 "Report-Msgid-Bugs-To: Ronald Huereca <ronalfy@gmail.com>\n"
-"POT-Creation-Date: 2015-03-24 16:55-0600\n"
+"POT-Creation-Date: 2015-08-25 11:27+0100\n"
 "PO-Revision-Date: \n"
-"Last-Translator: Ronald Huereca <ron@ronalfy.com>\n"
+"Last-Translator: Pixolin <pixolin@gmx.com>\n"
 "Language-Team: Ronald Huereca <ronalfy@gmail.com>\n"
 "Language: en_US\n"
 "MIME-Version: 1.0\n"
@@ -19,8 +19,8 @@ msgstr ""
 "X-Poedit-KeywordsList: __;_e;esc_html_e;esc_html_x:1,2c;esc_html__;"
 "esc_attr_e;esc_attr_x:1,2c;esc_attr__;_ex:1,2c;_nx:4c,1,2;_nx_noop:4c,1,2;"
 "_x:1,2c;_n:1,2;_n_noop:1,2;__ngettext:1,2;__ngettext_noop:1,2;_c,_nc:4c,1,2\n"
-"X-Poedit-Basepath: ../\n"
-"X-Generator: Poedit 1.5.3\n"
+"X-Poedit-Basepath: ..\n"
+"X-Generator: Poedit 1.7\n"
 "X-Poedit-SearchPath-0: .\n"
 
 #: includes/MPSUM_Admin.php:164 includes/MPSUM_Admin.php:180
@@ -104,9 +104,9 @@ msgstr ""
 #: includes/MPSUM_Admin_Core.php:160 includes/MPSUM_Admin_Core.php:167
 #: includes/MPSUM_Admin_Core.php:174 includes/MPSUM_Admin_Core.php:185
 #: includes/MPSUM_Admin_Core.php:193 includes/MPSUM_Admin_Core.php:201
-#: includes/MPSUM_Admin_Core.php:209 includes/MPSUM_Admin_Core.php:218
-#: includes/MPSUM_Admin_Core.php:227 includes/MPSUM_Admin_Core.php:238
-#: includes/MPSUM_Admin_Core.php:249 includes/MPSUM_Admin_Core.php:257
+#: includes/MPSUM_Admin_Core.php:209 includes/MPSUM_Admin_Core.php:219
+#: includes/MPSUM_Admin_Core.php:229 includes/MPSUM_Admin_Core.php:240
+#: includes/MPSUM_Admin_Core.php:251 includes/MPSUM_Admin_Core.php:259
 msgid "Enabled"
 msgstr ""
 
@@ -114,9 +114,9 @@ msgstr ""
 #: includes/MPSUM_Admin_Core.php:161 includes/MPSUM_Admin_Core.php:168
 #: includes/MPSUM_Admin_Core.php:175 includes/MPSUM_Admin_Core.php:186
 #: includes/MPSUM_Admin_Core.php:194 includes/MPSUM_Admin_Core.php:202
-#: includes/MPSUM_Admin_Core.php:210 includes/MPSUM_Admin_Core.php:219
-#: includes/MPSUM_Admin_Core.php:228 includes/MPSUM_Admin_Core.php:239
-#: includes/MPSUM_Admin_Core.php:250 includes/MPSUM_Admin_Core.php:258
+#: includes/MPSUM_Admin_Core.php:210 includes/MPSUM_Admin_Core.php:220
+#: includes/MPSUM_Admin_Core.php:230 includes/MPSUM_Admin_Core.php:241
+#: includes/MPSUM_Admin_Core.php:252 includes/MPSUM_Admin_Core.php:260
 msgid "Disabled"
 msgstr ""
 
@@ -182,72 +182,76 @@ msgstr ""
 msgid "Automatic Plugin Updates"
 msgstr ""
 
-#: includes/MPSUM_Admin_Core.php:211 includes/MPSUM_Admin_Core.php:220
+#: includes/MPSUM_Admin_Core.php:211 includes/MPSUM_Admin_Core.php:221
+msgid "Default"
+msgstr ""
+
+#: includes/MPSUM_Admin_Core.php:212 includes/MPSUM_Admin_Core.php:222
 msgid "Select Individually"
 msgstr ""
 
-#: includes/MPSUM_Admin_Core.php:212
+#: includes/MPSUM_Admin_Core.php:213
 msgid ""
-"Automatically update your plugins.  Select always on, always off, or select "
-"plugins individually."
+"Automatically update your plugins.  Select always on, always off, the "
+"WordPress default, or select plugins individually."
 msgstr ""
 
-#: includes/MPSUM_Admin_Core.php:216
+#: includes/MPSUM_Admin_Core.php:217
 msgid "Automatic Theme Updates"
 msgstr ""
 
-#: includes/MPSUM_Admin_Core.php:221
+#: includes/MPSUM_Admin_Core.php:223
 msgid ""
-"Automatically update your themes. Select always on, always off, or select "
-"themes individually."
+"Automatically update your themes. Select always on, always off, the "
+"WordPress default, or select themes individually."
 msgstr ""
 
-#: includes/MPSUM_Admin_Core.php:225
+#: includes/MPSUM_Admin_Core.php:227
 msgid "Translation Updates"
 msgstr ""
 
-#: includes/MPSUM_Admin_Core.php:229
+#: includes/MPSUM_Admin_Core.php:231
 msgid "Automatically update your translations."
 msgstr ""
 
-#: includes/MPSUM_Admin_Core.php:233
+#: includes/MPSUM_Admin_Core.php:235
 msgid "Notifications"
 msgstr ""
 
-#: includes/MPSUM_Admin_Core.php:236
+#: includes/MPSUM_Admin_Core.php:238
 msgid "Core Update E-mails"
 msgstr ""
 
-#: includes/MPSUM_Admin_Core.php:240
+#: includes/MPSUM_Admin_Core.php:242
 msgid ""
 "Disable e-mails that are sent when your site has been upgraded automatically."
 msgstr ""
 
-#: includes/MPSUM_Admin_Core.php:244
+#: includes/MPSUM_Admin_Core.php:246
 msgid "Miscellaneous"
 msgstr ""
 
-#: includes/MPSUM_Admin_Core.php:247
+#: includes/MPSUM_Admin_Core.php:249
 msgid "Browser Nag"
 msgstr ""
 
-#: includes/MPSUM_Admin_Core.php:251
+#: includes/MPSUM_Admin_Core.php:253
 msgid "Removes the browser nag for people using older browsers."
 msgstr ""
 
-#: includes/MPSUM_Admin_Core.php:255
+#: includes/MPSUM_Admin_Core.php:257
 msgid "WordPress Version in Footer"
 msgstr ""
 
-#: includes/MPSUM_Admin_Core.php:259
+#: includes/MPSUM_Admin_Core.php:261
 msgid "Removes the WordPress version in the footer."
 msgstr ""
 
-#: includes/MPSUM_Admin_Core.php:267
+#: includes/MPSUM_Admin_Core.php:269
 msgid "Save Changes"
 msgstr ""
 
-#: includes/MPSUM_Admin_Core.php:269
+#: includes/MPSUM_Admin_Core.php:271
 msgid "Reset to Defaults"
 msgstr ""
 
@@ -332,175 +336,209 @@ msgid ""
 msgstr ""
 
 #: includes/MPSUM_Admin_Help.php:95
-msgid "This plugin is tested so there are no known major issues."
+msgid ""
+"This plugin is tested with the most recent versions of WordPress to ensure "
+"that there are no major issues."
 msgstr ""
 
-#: includes/MPSUM_Admin_Help.php:97
-msgid "Tested with WordPress 4.1.1."
-msgstr ""
-
-#: includes/MPSUM_Admin_Help.php:98
-msgid "Tested with popular plugins to ensure that there are no conflicts."
-msgstr ""
-
-#: includes/MPSUM_Admin_Help.php:99
-msgid "Tested with popular themes to ensure that there are no conflicts."
-msgstr ""
-
-#: includes/MPSUM_Admin_Help.php:105
+#: includes/MPSUM_Admin_Help.php:100
 msgid "Overview"
 msgstr ""
 
-#: includes/MPSUM_Admin_Help.php:111
-msgid "Tabs"
+#: includes/MPSUM_Admin_Help.php:106
+msgid "Navigation"
 msgstr ""
 
-#: includes/MPSUM_Admin_Help.php:117
+#: includes/MPSUM_Admin_Help.php:112
 msgid "Documentation"
 msgstr ""
 
-#: includes/MPSUM_Admin_Help.php:123
+#: includes/MPSUM_Admin_Help.php:118
 msgid "Capability"
 msgstr ""
 
-#: includes/MPSUM_Admin_Help.php:129
+#: includes/MPSUM_Admin_Help.php:124
 msgid "Troubleshooting"
 msgstr ""
 
-#: includes/MPSUM_Admin_Plugins.php:135 includes/MPSUM_Admin_Themes.php:252
+#: includes/MPSUM_Admin_Plugins.php:128 includes/MPSUM_Admin_Themes.php:251
 #: includes/MPSUM_Plugins_List_Table.php:248
 #: includes/MPSUM_Themes_List_Table.php:258
 msgid "Allow Updates"
 msgstr ""
 
-#: includes/MPSUM_Admin_Plugins.php:139 includes/MPSUM_Admin_Themes.php:257
+#: includes/MPSUM_Admin_Plugins.php:132 includes/MPSUM_Admin_Themes.php:256
 #: includes/MPSUM_Plugins_List_Table.php:249
 #: includes/MPSUM_Themes_List_Table.php:259
 msgid "Disallow Updates"
 msgstr ""
 
-#: includes/MPSUM_Admin_Plugins.php:148 includes/MPSUM_Admin_Themes.php:266
+#: includes/MPSUM_Admin_Plugins.php:141 includes/MPSUM_Admin_Themes.php:265
 #: includes/MPSUM_Plugins_List_Table.php:253
 #: includes/MPSUM_Themes_List_Table.php:263
 msgid "Disallow Automatic Updates"
 msgstr ""
 
-#: includes/MPSUM_Admin_Plugins.php:152 includes/MPSUM_Admin_Themes.php:270
+#: includes/MPSUM_Admin_Plugins.php:145 includes/MPSUM_Admin_Themes.php:269
 msgid "Enable Automatic Updates"
 msgstr ""
 
-#: includes/MPSUM_Admin_Plugins.php:237
-msgid "The selected plugin updates have been enabled."
+#: includes/MPSUM_Admin_Plugins.php:231 includes/MPSUM_Admin_Themes.php:191
+msgid "Settings have been updated."
 msgstr ""
 
-#: includes/MPSUM_Admin_Plugins.php:239
+#: includes/MPSUM_Admin_Plugins.php:234
+msgid "The selected plugins have had automatic updates enabled."
+msgstr ""
+
+#: includes/MPSUM_Admin_Plugins.php:236
+msgid "The selected plugins have had automatic updates disabled."
+msgstr ""
+
+#: includes/MPSUM_Admin_Plugins.php:238
 msgid "The selected plugin updates have been disabled."
 msgstr ""
 
-#: includes/MPSUM_Admin_Plugins.php:255
+#: includes/MPSUM_Admin_Plugins.php:240
+msgid "The selected plugin updates have been enabled."
+msgstr ""
+
+#: includes/MPSUM_Admin_Plugins.php:256
 msgid "Plugin Update Options"
 msgstr ""
 
-#: includes/MPSUM_Admin_Plugins.php:259
+#: includes/MPSUM_Admin_Plugins.php:260
 msgid "All plugin updates have been disabled."
 msgstr ""
 
-#: includes/MPSUM_Admin_Themes.php:198
-msgid "The selected theme updates have been enabled."
+#: includes/MPSUM_Admin_Themes.php:193
+msgid "The selected themes have had automatic updates enabled."
 msgstr ""
 
-#: includes/MPSUM_Admin_Themes.php:200
+#: includes/MPSUM_Admin_Themes.php:195
+msgid "The selected themes have had automatic updates disabled."
+msgstr ""
+
+#: includes/MPSUM_Admin_Themes.php:197
 msgid "The selected theme updates have been disabled."
 msgstr ""
 
-#: includes/MPSUM_Admin_Themes.php:217
+#: includes/MPSUM_Admin_Themes.php:199
+msgid "The selected theme updates have been enabled."
+msgstr ""
+
+#: includes/MPSUM_Admin_Themes.php:216
 msgid "Theme Update Options"
 msgstr ""
 
-#: includes/MPSUM_Admin_Themes.php:222
+#: includes/MPSUM_Admin_Themes.php:221
 msgid "All theme updates have been disabled."
 msgstr ""
 
-#: includes/MPSUM_List_Table.php:130
+#: includes/MPSUM_List_Table.php:143
 msgid "List View"
 msgstr ""
 
-#: includes/MPSUM_List_Table.php:131
+#: includes/MPSUM_List_Table.php:144
 msgid "Excerpt View"
 msgstr ""
 
-#: includes/MPSUM_List_Table.php:287
+#: includes/MPSUM_List_Table.php:313
 msgid "No items found."
 msgstr ""
 
-#: includes/MPSUM_List_Table.php:413
+#: includes/MPSUM_List_Table.php:439
 msgid "Select bulk action"
 msgstr ""
 
-#: includes/MPSUM_List_Table.php:415
+#: includes/MPSUM_List_Table.php:441
 msgid "Bulk Actions"
 msgstr ""
 
-#: includes/MPSUM_List_Table.php:425
+#: includes/MPSUM_List_Table.php:451
 msgid "Apply"
 msgstr ""
 
-#: includes/MPSUM_List_Table.php:513
+#: includes/MPSUM_List_Table.php:501
+msgid "Show more details"
+msgstr ""
+
+#: includes/MPSUM_List_Table.php:556
 msgid "Filter by date"
 msgstr ""
 
-#: includes/MPSUM_List_Table.php:515
+#: includes/MPSUM_List_Table.php:558
 msgid "All dates"
 msgstr ""
 
-#: includes/MPSUM_List_Table.php:528
+#: includes/MPSUM_List_Table.php:571
 #, php-format
 msgid "%1$s %2$d"
 msgstr ""
 
-#: includes/MPSUM_List_Table.php:575
+#: includes/MPSUM_List_Table.php:623
 #, php-format
-msgid "%s pending"
+msgid "%s comment"
+msgid_plural "%s comments"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/MPSUM_List_Table.php:624
+#, php-format
+msgid "%s approved comment"
+msgid_plural "%s approved comments"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/MPSUM_List_Table.php:625
+#, php-format
+msgid "%s pending comment"
+msgid_plural "%s pending comments"
+msgstr[0] ""
+msgstr[1] ""
+
+#: includes/MPSUM_List_Table.php:630 includes/MPSUM_List_Table.php:642
+msgid "No comments"
 msgstr ""
 
-#: includes/MPSUM_List_Table.php:654 includes/MPSUM_List_Table.php:1076
+#: includes/MPSUM_List_Table.php:642
+msgid "No approved comments"
+msgstr ""
+
+#: includes/MPSUM_List_Table.php:723 includes/MPSUM_List_Table.php:1287
 #, php-format
-msgid "1 item"
+msgid "%s item"
 msgid_plural "%s items"
 msgstr[0] ""
 msgstr[1] ""
 
-#: includes/MPSUM_List_Table.php:673
-msgid "Go to the first page"
+#: includes/MPSUM_List_Table.php:758
+msgid "First page"
 msgstr ""
 
-#: includes/MPSUM_List_Table.php:680
-msgid "Go to the previous page"
+#: includes/MPSUM_List_Table.php:768
+msgid "Previous page"
 msgstr ""
 
-#: includes/MPSUM_List_Table.php:689
-msgid "Select Page"
+#: includes/MPSUM_List_Table.php:775 includes/MPSUM_List_Table.php:778
+msgid "Current Page"
 msgstr ""
 
-#: includes/MPSUM_List_Table.php:690
-msgid "Current page"
-msgstr ""
-
-#: includes/MPSUM_List_Table.php:696
+#: includes/MPSUM_List_Table.php:784
 #, php-format
 msgctxt "paging"
 msgid "%1$s of %2$s"
 msgstr ""
 
-#: includes/MPSUM_List_Table.php:700
-msgid "Go to the next page"
+#: includes/MPSUM_List_Table.php:791
+msgid "Next page"
 msgstr ""
 
-#: includes/MPSUM_List_Table.php:707
-msgid "Go to the last page"
+#: includes/MPSUM_List_Table.php:801
+msgid "Last page"
 msgstr ""
 
-#: includes/MPSUM_List_Table.php:844
+#: includes/MPSUM_List_Table.php:1011
 msgid "Select All"
 msgstr ""
 
@@ -638,4 +676,10 @@ msgstr ""
 
 #: includes/MPSUM_Themes_List_Table.php:342
 msgid "Visit Theme Site"
+msgstr ""
+
+#: main.php:335
+msgid ""
+"Manage and disable WordPress updates, including core, plugin, theme, and "
+"automatic updates - Works with Multisite."
 msgstr ""

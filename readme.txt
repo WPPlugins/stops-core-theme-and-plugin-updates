@@ -1,9 +1,9 @@
 === Easy Updates Manager ===
 Contributors: kidsguide, ronalfy
-Tags: updates manager, easy updates manager, disable updates manager, disable updates, update control, plugin updates, theme updates, core updates, automatic updates
+Tags: updates manager, easy updates manager, disable updates manager, disable updates, update control, plugin updates, theme updates, core updates, automatic updates, multisite
 Requires at least: 4.3
 Tested up to: 4.3
-Stable tag: 5.1.0
+Stable tag: 5.1.1
 License: GPLv2 or later
 
 Manage all your WordPress updates, including individual plugin/theme updates, automatic updates, and loads more. Also works with WordPress Multisite.
@@ -36,16 +36,24 @@ Easy Updates Manager is a light yet powerful plugin which enables you to manage 
 
 For more information on how to use Easy Updates Manager, check out our <a href="https://github.com/easy-updates-manager/easy-updates-manager/wiki">wiki</a>.
 
+<h3>Translations</h3>
+
+<ul>
+<li>German - Props <a href="https://github.com/pixolin">Bego Mario Garde</a></li>
+</ul>
+
+If you are interested in translating our plugin, please create a new support request with a link to your translation or <a href="https://github.com/easy-updates-manager/easy-updates-manager">submit a pull request</a>.
+
 == Screenshots ==
-1. Easy Updates Manager on Single-Site Plugins Screen with Shortcut Configure Option
-2. Easy Updates Manager Options are Under Dashboard on Single-Site
-3. Easy Updates Manager on Multisite Plugins Screen with Shortcut Configure Option
-4. Easy Updates Manager Options are Under Updates on Multisite
-5. General Options Allow You to Enable or Disable Updates
-6. Plugin Options Allow You to Enable or Disable Updates Per Plugin
-7. Theme Options Allow You to Enable or Disable Updates Per Theme
-8. Advanced Options Allow You to Exclude Users or Reset All Options
-9. Help Screen Provides Helpful Links
+1. Single site install settings page location
+2. Multisite install settings page location
+3. Global settings in General tab
+4. Automatic Update settings in General tab
+5. Notification and Miscellaneous settings in Global tab
+6. Enable/Disable updates and automatic updates individually for plugins
+7. Enable/Disable updates and automatic updates individually for themes
+8. Advanced options tab
+9. Help tab
 
 == Installation == 
 <strong>Installing Easy Updates Manager in your WordPress Dashboard</strong> (recommended)
@@ -89,8 +97,16 @@ For additional information and FAQs for Easy Updates Manager check out our <a hr
 
 == Changelog ==
 
+= 5.1.1 =
+Updated: 2015-08-24
+
+* Fixed internationalization in plugin files.
+* Added German translation.
+* Updated internal plugin documentation.
+* Fixing errant status messages.
+
 = 5.1.0 =
-Updated: 2015-08-11
+Updated: 2015-08-13
 
 * WordPress 4.3 tested and is now the minimum supported version.
 * Added default option to plugin/theme automatic updates.
@@ -109,6 +125,10 @@ In version 5.0.0 we completely re-wrote the plugin to offer a faster and more se
 * New contributor: <a href="https://profiles.wordpress.org/ronalfy">ronalfy</a>
 
 == Upgrade Notice ==
+
+= 5.1.1 =
+Fixing internationalization issues and adding German translation.
+
 = 5.1.0 =
 Only upgrade if using WordPress 4.3. Many changes to ensure WordPress 4.3 compatibility. 
 

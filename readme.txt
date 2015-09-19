@@ -2,8 +2,8 @@
 Contributors: kidsguide, ronalfy
 Tags: updates manager, easy updates manager, disable updates manager, disable updates, update control, plugin updates, theme updates, core updates, automatic updates, multisite
 Requires at least: 4.3
-Tested up to: 4.3
-Stable tag: 5.1.1
+Tested up to: 4.3.1
+Stable tag: 5.2.0
 License: GPLv2 or later
 
 Manage all your WordPress updates, including individual plugin/theme updates, automatic updates, and loads more. Also works with WordPress Multisite.
@@ -56,6 +56,9 @@ If you are interested in translating our plugin, please create a new support req
 9. Help tab
 
 == Installation == 
+
+[youtube https://www.youtube.com/watch?v=V8AWwBc6GrU]
+
 <strong>Installing Easy Updates Manager in your WordPress Dashboard</strong> (recommended)
 
 1. You can also upload it by going into your 'Plugins' section and selecting add a new plugin
@@ -89,13 +92,19 @@ A plugin was also created to change the background updates email address: https:
 = Automatic Updates =
 
 Check out our video on how the automatic updating works in WordPress.
-[youtube https://www.youtube.com/watch?v=VBAfoK1PP0o]
+[youtube https://www.youtube.com/watch?v=V8AWwBc6GrU]
 
 = Additional Information and FAQ =
 
 For additional information and FAQs for Easy Updates Manager check out our <a href="https://github.com/easy-updates-manager/easy-updates-manager/wiki">wiki</a>.
 
 == Changelog ==
+
+= 5.2.0 =
+* Released 2015-09-19
+* Added Force check in the Advanced Tab.
+* Better support for third-party plugins.
+* Updating the filter priority for better update experience with third-party plugins.
 
 = 5.1.1 =
 Updated: 2015-08-24
@@ -125,6 +134,9 @@ In version 5.0.0 we completely re-wrote the plugin to offer a faster and more se
 * New contributor: <a href="https://profiles.wordpress.org/ronalfy">ronalfy</a>
 
 == Upgrade Notice ==
+
+= 5.2.0 =
+Force update button available. Better support for third-party solutions.
 
 = 5.1.1 =
 Fixing internationalization issues and adding German translation.

@@ -4,7 +4,7 @@ Plugin Name: Easy Updates Manager
 Plugin URI: https://wordpress.org/plugins/stops-core-theme-and-plugin-updates/
 Description: Manage and disable WordPress updates, including core, plugin, theme, and automatic updates - Works with Multisite.
 Author: kidsguide, ronalfy, pixolin, roary86
-Version: 5.4.1
+Version: 5.4.2
 Requires at least: 4.3
 Author URI: https://wordpress.org/plugins/stops-core-theme-and-plugin-updates/
 Contributors: kidsguide, ronalfy
@@ -283,7 +283,7 @@ class MPSUM_Updates_Manager {
 	public function plugins_loaded() {
 		//Skip disable updates if a user is excluded
 		$disable_updates_skip = false;
-		if ( current_user_can( 'update_core' ) ) {
+		if ( current_user_can( 'install_plugins' ) ) {
 			$current_user = wp_get_current_user();
 			$current_user_id = $current_user->ID;
 			$excluded_users = MPSUM_Updates_Manager::get_options( 'excluded_users' );
@@ -361,7 +361,7 @@ class MPSUM_Updates_Manager {
             
     }
 	public function ajax_disable_updates() {
-    	if ( !current_user_can( 'update_core' ) ) return;
+    	if ( !current_user_can( 'install_plugins' ) ) return;
     	$options = MPSUM_Updates_Manager::get_options( 'core' );
 		$options = wp_parse_args( $options, MPSUM_Admin_Core::get_defaults() );
     	if ( 'on' == $_POST[ 'new_val' ] ) {

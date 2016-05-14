@@ -2,10 +2,10 @@
 /*
 Plugin Name: Easy Updates Manager
 Plugin URI: https://wordpress.org/plugins/stops-core-theme-and-plugin-updates/
-Description: Manage and disable WordPress updates, including core, plugin, theme, and automatic updates - Works with Multisite.
-Author: kidsguide, ronalfy, pixolin, roary86
-Version: 5.4.5
-Requires at least: 4.3
+Description: Manage and disable WordPress updates, including core, plugin, theme, and automatic updates - Works with Multisite and has built-in logging features.
+Author: Easy Updates Manager Team
+Version: 6.0.0
+Requires at least: 4.4
 Author URI: https://wordpress.org/plugins/stops-core-theme-and-plugin-updates/
 Contributors: kidsguide, ronalfy
 Text Domain: stops-core-theme-and-plugin-updates
@@ -295,6 +295,12 @@ class MPSUM_Updates_Manager {
 			MPSUM_Disable_Updates::run();
 		}
 		
+		// Logging
+		$options = MPSUM_Updates_Manager::get_options( 'core' );
+		if ( isset( $options[ 'logs' ] ) && 'on' == $options[ 'logs' ] ) {
+    		MPSUM_Logs::run();
+		}
+		
 		add_action( 'wp_ajax_mpsum_ajax_action', array( $this, 'ajax_update_option' ) );
 		
 		
@@ -309,7 +315,6 @@ class MPSUM_Updates_Manager {
         if ( !wp_verify_nonce( $_POST[ '_ajax_nonce' ], 'mpsum_options_save' ) ) {
             die( 'Cheating, huh' );
         }
-        error_log( print_r( $_REQUEST, true ) );
         if ( !isset( $_POST[ 'context' ] ) || !isset( $_POST[ 'data_action' ] ) ) {
             die('');
         }
@@ -324,7 +329,6 @@ class MPSUM_Updates_Manager {
 		$options = wp_parse_args( $options, MPSUM_Admin_Core::get_defaults() );
 		if ( 'core' == $context ) {
     		$options[ $option ] = $option_value;
-    		error_log( print_r( $options, true ) );
     		if ( $option == 'automatic_theme_updates' || $option == 'automatic_plugin_updates' ) {
         	    $options[ $option ] = $val;	
             }

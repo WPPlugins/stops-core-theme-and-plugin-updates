@@ -3,7 +3,7 @@ Contributors: kidsguide, ronalfy, roary86, bigwing
 Tags: updates manager, easy updates manager, disable updates manager, disable updates, update control, plugin updates, theme updates, core updates, automatic updates, multisite, logs
 Requires at least: 4.4
 Tested up to: 4.5
-Stable tag: 6.0.3
+Stable tag: 6.0.5
 License: GPLv2 or later
 Donate link: https://mediaron.com/contribute/
 
@@ -86,9 +86,7 @@ Unfortunately, we do not support older versions of WordPress or the non-current 
 
 = How do I change the WordPress update notification e-mail? =
 
-There's some documentation about changing the notification e-mail here: http://www.iwebcontrol.co.uk/2013/10/change-wordpress-auto-update-email-address/
-
-A plugin was also created to change the background updates email address: https://wordpress.org/plugins/background-update-notification-email-address/
+At the moment a feature like this is not available in Easy Updates Manager. We recommend that you use https://wordpress.org/plugins/background-update-notification-email-address/
 
 = Automatic Updates =
 
@@ -104,6 +102,12 @@ Check out our video on how the automatic updating works in WordPress.
 For additional information and FAQs for Easy Updates Manager check out our <a href="https://github.com/easy-updates-manager/easy-updates-manager/wiki">wiki</a>.
 
 == Changelog ==
+
+= 6.0.5 = 
+Released 2016-05-20
+
+* Added new filter: `mpsum_default_options` to set defaults programmatically
+* Bug fix: CSS styles for dashboard were applied to the list views.
 
 = 6.0.3 =
 Released 2016-05-17
@@ -204,6 +208,9 @@ In version 5.0.0 we completely re-wrote the plugin to offer a faster and more se
 * New contributor: <a href="https://profiles.wordpress.org/ronalfy">ronalfy</a>
 
 == Upgrade Notice ==
+
+= 6.0.5 =
+New filter mpsum_default_options. Style fixes for list views.
 
 = 6.0.3 =
 Allow translation logging for automatic updates. Fix PHP warning on plugins page in multisite.
